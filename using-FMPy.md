@@ -4,7 +4,7 @@ Install Python (tested with 3.5.4)
 then `python -m pip install --upgrade fmpy lxml numpy requests matplotlib`
 
 # Run
-`python -m fmpy.ssp.simulate Blinking.ssp --show-plot  --stop-time 10`
+`python -m simulate Blinking.ssp --show-plot  --stop-time 10`
 
 Blinking.ssp is a zip file containing an xml 'SystemStructure.ssd' and related FMUs (in resources subdirectory)
 
@@ -12,7 +12,7 @@ Blinking.ssp is a zip file containing an xml 'SystemStructure.ssd' and related F
 <SystemStructureDescription xmlns="http://www.pmsf.net/xsd/SystemStructureDescriptionDraft" version="Draft20170606" name="Blinking">
     <System name="Blinking">
         <Elements>
-            <Component name="Switch" source="resources/Modelica_Blocks_Sources_BooleanPulse.fmu" type="application/x-fmu-sharedlibrary">
+            <Component name="Switch" source="resources/BooleanPulse5.fmu" type="application/x-fmu-sharedlibrary">
                 <Connectors>
                     <Connector name="y" kind="output"/>
                 </Connectors>
@@ -30,3 +30,6 @@ Blinking.ssp is a zip file containing an xml 'SystemStructure.ssd' and related F
         </Connections>
     </System>
 </SystemStructureDescription>```
+
+This description tell to fmpy.ssp module used by simulate.py how to link defined FMU (BooleanPulse5.fmu and RaspberryPi GPIO Simulator.fmu). then it will start the simulation.
+Files used for this simulation can be found here : https://github.com/RaspInLoop/RaspInLoop.github.io/tree/master/DownloadArea/SSP
