@@ -29,7 +29,10 @@ Blinking.ssp is a zip file containing an xml 'SystemStructure.ssd' and related F
             <Connection startElement="Switch" startConnector="y" endElement="Raspberry" endConnector="GPIO 2"/>
         </Connections>
     </System>
-</SystemStructureDescription>```
+</SystemStructureDescription>
+```
+
+
 
 This description tell to fmpy.ssp module used by simulate.py how to link defined FMU (BooleanPulse5.fmu and RaspberryPi GPIO Simulator.fmu). then it will start the simulation.
 Files used for this simulation can be found here : [https://github.com/RaspInLoop/RaspInLoop.github.io/tree/master/DownloadArea/SSP](https://github.com/RaspInLoop/RaspInLoop.github.io/tree/master/DownloadArea/SSP)
